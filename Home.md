@@ -1,0 +1,21 @@
+Welcome to the scriptKGS wiki!
+
+## Ideas for future scripts
+Chris [3d]I would like a script that instantly declines all undo attempts without even notifying me, and messages my opponent that I am running a modified client that will not even allow undos
+
+cronin [-]aha! a worthy idea. thanks!
+
+ericj [2k]I wish it was in the game setup. Undo policy: none, one, unlimited, whatever other ideas we could come up with
+
+Chris [3d]I believe the first time I asked for that was like when this server was 6 months old
+
+ericj [2k]Never, ask once, always ask maybe?
+
+Chris [3d]would have saved a lot bad feelings and wasted games over the years
+Chris [3d]"never" would be enough for me, but sure
+
+hoesay [-]Create another option. One that will result in a popup window for the one requesting an undo. "Are you sure?". If they click "yes", it asks "Are you really sure?" etc.
+hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup window, which might be annoying. Are you sure you want to inconvenience them to correct for a mistake that was clearly your fault?"
+
++
+cumulative amount of undos for a given player
