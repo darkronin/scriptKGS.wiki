@@ -19,5 +19,8 @@ hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup
 
 `var bs = document.getElementsByClassName('GameUndoPrompt-buttons');if(bs.length > 0)bs[0].getElementsByClassName('Button')[1].click();`
 
+`var cs= document.getElementsByClassName('ChatMessageBar-input');`
+`cs[0].parentElement.submit() // leads to site error`
+
 +
 cumulative amount of undos for a given player
