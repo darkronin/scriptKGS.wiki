@@ -17,5 +17,7 @@ Chris [3d]"never" would be enough for me, but sure
 hoesay [-]Create another option. One that will result in a popup window for the one requesting an undo. "Are you sure?". If they click "yes", it asks "Are you really sure?" etc.
 hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup window, which might be annoying. Are you sure you want to inconvenience them to correct for a mistake that was clearly your fault?"
 
+`var bs = document.getElementsByClassName('GameUndoPrompt-buttons');if(bs.length > 0)bs[0].getElementsByClassName('Button')[1].click();`
+
 +
 cumulative amount of undos for a given player
