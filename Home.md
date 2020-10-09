@@ -24,3 +24,7 @@ hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup
 
 +
 cumulative amount of undos for a given player
+
++
+
+notification/alert when specified user(s) come online
