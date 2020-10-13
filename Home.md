@@ -23,8 +23,14 @@ hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup
 `cs[0].parentElement.submit() // leads to site error`
 
 +
+
 cumulative amount of undos for a given player
 
 +
 
 notification/alert when specified user(s) come online
+
+
++
+
+probably not possible, but a small image preview after image links, like in Wikipedia
