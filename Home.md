@@ -33,7 +33,8 @@ notification/alert when specified user(s) come online
 
 +
 
-probably not possible, but a small image preview after image links, like in Wikipedia
+~~probably not possible, but a small image preview after image links, like in Wikipedia~~
+actually done... `expandimg.js`
 
 +
 
