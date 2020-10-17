@@ -34,3 +34,8 @@ notification/alert when specified user(s) come online
 +
 
 probably not possible, but a small image preview after image links, like in Wikipedia
+
++
+
+keepalive script draft
+javascript:(function(){function clickaway(){if(document.getElementsByClassName('MainNav-account-trigger').length > 0)document.getElementsByClassName('MainNav-account-trigger')[0].click();if(document.getElementsByClassName('MainNav-item').length > 0)document.getElementsByClassName('MainNav-item')[2].click();};setInterval( clickaway, 99000 );})();
