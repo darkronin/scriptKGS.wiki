@@ -40,3 +40,7 @@ actually done... `expandimg.js`
 
 keepalive script draft
 javascript:(function(){function clickaway(){if(document.getElementsByClassName('MainNav-account-trigger').length > 0)document.getElementsByClassName('MainNav-account-trigger')[0].click();if(document.getElementsByClassName('MainNav-item').length > 0)document.getElementsByClassName('MainNav-item')[2].click();};setInterval( clickaway, 99000 );})();
+
++
+
+sortable chat messages - make it possible to rearrange chat items by drag and drop
