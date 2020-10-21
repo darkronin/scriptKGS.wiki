@@ -53,3 +53,10 @@ setInterval( clickaway, 99000 );})();
 +
 
 sortable chat messages - make it possible to rearrange chat items by drag and drop
+
++
+
+color picker for board background - see `https://www.w3schools.com/colors/colors_picker.asp`
+```HTML
+ <input type="color" id="html5colorpicker" onchange="clickColor(0, -1, -1, 5)" value="#ff0000" style="width:85%;">
+```
