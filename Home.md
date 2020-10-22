@@ -18,6 +18,23 @@ hoesay [-]Create another option. One that will result in a popup window for the 
 hoesay [-]"You"re about to ask for an undo. This will give your opponent a popup window, which might be annoying. Are you sure you want to inconvenience them to correct for a mistake that was clearly your fault?"
 
 ```javascript
+/* crappy alternate button - best would be to intercept the onclick of d[0]
+but d[0].onclick = function(){var t...  already triggers the event */
+var d = document.getElementsByClassName('GamePlayActions-undo');
+d[0].style.width='1px';
+d[0].innerText='';
+/* d[0].parentElement.parentElement holds the buttons */
+var b2 = document.createElement('button')
+d[0].parentElement.parentElement.appendChild(b2)
+b2.style.marginLeft = '-230px';
+b2.textContent = 'Undo';
+b2.style.background='yellow'; /* this looks crappy and unlike the other buttons */
+var b2.onclick = function(){var t = confirm("Are you sure?");
+if(t)t = confirm("Are you really sure?");
+if(t)t = confirm("You're about to ask for an undo. This will give your opponent a popup window, which might be annoying. Are you sure you want to inconvenience them to correct for a mistake that was clearly your fault?");if(t){d[0].click()}else{return false}}
+```
+
+```javascript
 var bs = document.getElementsByClassName('GameUndoPrompt-buttons');if(bs.length > 0)bs[0].getElementsByClassName('Button')[1].click();
 
 var cs= document.getElementsByClassName('ChatMessageBar-input');
