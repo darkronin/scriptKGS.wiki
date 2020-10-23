@@ -77,3 +77,40 @@ color picker for board background - see `https://www.w3schools.com/colors/colors
 ```HTML
  <input type="color" id="html5colorpicker" onchange="clickColor(0, -1, -1, 5)" value="#ff0000" style="width:85%;">
 ```
+
+```javascript
+////////////////////////////////////////////////////////////////
+var mt = document.getElementsByClassName('MainNav-tabs')[0]
+gg = Object.assign(document.createElement('div'),{id:'myModal',innerText:""});
+gg.style.position='fixed';
+gg.style.zIndex ='1';
+gg.style.left = '300px';
+gg.style.top = '100px';
+gg.style.backgroundColor = 'gray';
+gg.style.width = '500px';
+gg.style.height = '150px';
+hh = Object.assign(document.createElement('input'),{type:'color',id:'html5colorpicker',value:'#ff00ff',style:'width:99%'});
+hh.onchange="alert('changed');";
+gg.appendChild(hh);
+var bb = document.createElement('button');
+gg.appendChild(bb);
+gg.style.display = 'none';
+mt.appendChild(gg);
+
+/* var gsp = document.getElementsByClassName('GameScreen-players')[0];
+gsp.onclick = function() {  gg.style.display = "block"; } */
+var gb = document.getElementsByClassName('GameScreen-board')[0];
+window.onclick = function(ev) { if (ev.target == gb.parentElement) gg.style.display = "block"; }
+gg.onclick = function(ev) { gg.style.display = "none"; }
+
+h2h = document.createElement('h2');
+h2h.innerText= 'Pick a new board colour!';
+h2h.align = 'center';
+gg.appendChild(h2h);
+
+/* actually setting the colour */
+hh.addEventListener("change", function(ev){console.log(ev.target.value);document.getElementsByClassName('Board')[0].style.background=ev.target.value})
+
+/* maybe do without the modal dialog? */
+///////////////////////
+```
