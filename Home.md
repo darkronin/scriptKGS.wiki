@@ -114,3 +114,11 @@ hh.addEventListener("change", function(ev){console.log(ev.target.value);document
 /* maybe do without the modal dialog? */
 ///////////////////////
 ```
+
++
+
+rank stats for the current room (override "Contribute" or "Feedback" buttons?)
+
+`mt.appendChild(bb);`
+
+`👤[-][?]21k+ 20-19 18-17 16-15 14-13 12-11 10-9 8-7 6-5 4-3 2-1`
