@@ -122,3 +122,15 @@ rank stats for the current room (override "Contribute" or "Feedback" buttons?)
 `mt.appendChild(bb);`
 
 `👤[-][?]21k+ 20-19 18-17 16-15 14-13 12-11 10-9 8-7 6-5 4-3 2-1`
+
++
+
+guess-the-move
+play sound:
+https://freesound.org/people/Mativve/sounds/391540/ (better)
+https://freesound.org/people/Kastenfrosch/sounds/521949/
+https://freesound.org/people/MattLeschuck/sounds/511484/ (subtle)
+
++
+
+reorder userlist alphabetically (might be broken by an entering new user, though)
