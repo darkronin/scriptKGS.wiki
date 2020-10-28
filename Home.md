@@ -125,6 +125,27 @@ rank stats for the current room (override "Contribute" or "Feedback" buttons?)
 
 +
 
+cronin [-]what do you think of this, eric - a "spoiler" feature in the chat-script? like <spoiler>the film ends with such and such scene!</spoiler>
+
+ericj [2k]so you"d, say, click on it and reveal the text?
+
+cronin [-]to be displayed like ████████ like in reddit
+
+ericj [2k]high on the easy to implement side, pretty low value for kgs, honestly :)
+
+cronin [-]earlier"s chat in the ECR contained some spoilers about the new show, and I thought wait a minute...
+
+cronin [-]but it could be useful in a game chat, when posting a sequence (e.g. S1 S2 T1 T2 ...) it would allow other spectators to think about it
+
+kindred [?]spoiler tag would be neat, but it wasn"t spoiler for me to point out the politics behind the show
+
+ericj [2k]haha cue the argument. I see what you mean.
+ericj [2k]suggesting a next move could be considered a spoiler
+
+alfalfa [4k]or a wager
+
+cronin [-]omg! or posting a move in chat and play a success! audio tune if it was the right guess
+
 guess-the-move
 play sound:
 https://freesound.org/people/Mativve/sounds/391540/ (better)
