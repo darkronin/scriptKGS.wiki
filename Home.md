@@ -155,3 +155,10 @@ https://freesound.org/people/MattLeschuck/sounds/511484/ (subtle)
 +
 
 reorder userlist alphabetically (might be broken by an entering new user, though)
+
++
+
+```
+function givedonut(){var mt = document.getElementsByClassName('MainNav-tabs')[0];gg = Object.assign(document.createElement('div'));gg.style.position='fixed';gg.style.zIndex ='1';
+gg.style.left = '100px';gg.style.top = '50px';gg.style.width = '500px';gg.style.height = '15px';hh = Object.assign(document.createElement('img'),{src:'https://thumbs.gfycat.com/BonyZealousCockatiel-small.gif',style:'width:99%'});hh.onclick=function(ev){mt.removeChild(gg);};gg.appendChild(hh);mt.appendChild(gg);}
+```
