@@ -162,3 +162,11 @@ reorder userlist alphabetically (might be broken by an entering new user, though
 function givedonut(){var mt = document.getElementsByClassName('MainNav-tabs')[0];gg = Object.assign(document.createElement('div'));gg.style.position='fixed';gg.style.zIndex ='1';
 gg.style.left = '100px';gg.style.top = '50px';gg.style.width = '500px';gg.style.height = '15px';hh = Object.assign(document.createElement('img'),{src:'https://thumbs.gfycat.com/BonyZealousCockatiel-small.gif',style:'width:99%'});hh.onclick=function(ev){mt.removeChild(gg);};gg.appendChild(hh);mt.appendChild(gg);}
 ```
+```
+javascript:(function(){function givedonut(){var mt = document.getElementsByClassName('MainNav-tabs')[0];gg = Object.assign(document.createElement('div'));gg.style.position='fixed';gg.style.zIndex ='1';
+gg.style.left = '100px';gg.style.top = '50px';gg.style.width = '500px';gg.style.height = '15px';hh = Object.assign(document.createElement('img'),{src:'https://thumbs.gfycat.com/BonyZealousCockatiel-small.gif',style:'width:99%'});hh.onclick=function(ev){mt.removeChild(gg);};gg.appendChild(hh);mt.appendChild(gg);}window.kgs = {donut:0};d=function(){var li = document.getElementsByClassName('ChatMessages-item');
+for(il2 = window.kgs.donut; il2 < li.length ; il2++){if(li[il2].children[0].children[1].innerText.includes('donut'))givedonut();};window.kgs = {donut: li.length-1};}d();setInterval(d, 1000);})();
+```
+```
+li[il2].onmouseover=(function(qx,qy){return function(){crosshair(qx,qy);}})(qx,qy);
+```
