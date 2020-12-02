@@ -170,3 +170,15 @@ for(il2 = window.kgs.donut; il2 < li.length ; il2++){if(li[il2].children[0].chil
 ```
 li[il2].onmouseover=(function(qx,qy){return function(){crosshair(qx,qy);}})(qx,qy);
 ```
+
+Agronski [8k]~'ALERT: Your opponent has escaped. Please remain calm.'
+
+mongo [2k]and carry on playing
+
+cronin [-]maybe with a nice siren :D
+
+mongo [2k]flashing would be good
+
+cronin [-]https://freesound.org/people/robpnicholson/sounds/511597
+
+alfalfa [4k]could you make it so that the escaper's computer makes a fart sound,, so as to embarass him?
