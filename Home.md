@@ -182,3 +182,11 @@ mongo [2k]flashing would be good
 cronin [-]https://freesound.org/people/robpnicholson/sounds/511597
 
 alfalfa [4k]could you make it so that the escaper's computer makes a fart sound,, so as to embarass him?
+
++
+
+Michaelmas [-]cronin, make a plugin that reformats all chats into iambic pentameter!
+
+AmyTS [?]make it happen, cronin.
+
+AmyTS [?]we need you
